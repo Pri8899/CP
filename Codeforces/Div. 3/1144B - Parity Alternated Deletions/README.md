@@ -1,0 +1,93 @@
+# B. Parity Alternated Deletions
+ 
+| Field | Value |
+|---|---|
+| **Contest** | [1144](https://codeforces.com/contest/1144) |
+| **Problem** | [1144B — Parity Alternated Deletions](https://codeforces.com/contest/1144/problem/B) |
+| **Rating** | 900 |
+| **Tags** | greedy, implementation, sortings |
+| **Verdict** | ✅ Accepted |
+| **Language** | C++23 (GCC 14-64, msys2) |
+| **Runtime** | 31 ms |
+| **Memory** | 0 KB |
+
+---
+
+| ⏱ Time Limit | 💾 Memory Limit |
+|---|---|
+| 2 seconds | 256 megabytes |
+
+---
+
+Polycarp has an array `a` consisting of `n` integers.
+
+He wants to play a game with this array. The game consists of several moves. On the first move he chooses any element and deletes it (after the first move the array contains `n-1` elements). For each of the next moves he chooses any element with the only restriction: its parity should differ from the parity of the element deleted on the previous move. In other words, he alternates parities (even-odd-even-odd-... or odd-even-odd-even-...) of the removed elements. Polycarp stops if he can't make a move.
+
+Formally: 
+
+ - If it is the first move, he chooses any element and deletes it;
+- If it is the second or any next move: - if the last deleted element was **odd**, Polycarp chooses any **even** element and deletes it;
+- if the last deleted element was **even**, Polycarp chooses any **odd** element and deletes it.
+- If after some move Polycarp cannot make a move, the game ends.
+
+Polycarp's goal is to **minimize** the sum of **non-deleted** elements of the array after end of the game. If Polycarp can delete the whole array, then the sum of **non-deleted** elements is zero.
+
+Help Polycarp find this value.
+
+## Input
+
+The first line of the input contains one integer `n` ( `1 ≤ n ≤ 2000` ) — the number of elements of `a`.
+
+The second line of the input contains `n` integers `a₁, a₂, …, aₙ` ( `0 ≤ aᵢ ≤ 10⁶` ), where `aᵢ` is the `i` -th element of `a`.
+
+## Output
+
+Print one integer — the **minimum** possible sum of **non-deleted** elements of the array after end of the game.
+
+## Examples
+
+**Example 1:**
+
+```
+5
+1 5 7 8 2
+```
+
+**Output 1:**
+
+```
+0
+```
+
+**Example 2:**
+
+```
+6
+5 1 2 4 6 3
+```
+
+**Output 2:**
+
+```
+0
+```
+
+**Example 3:**
+
+```
+2
+1000000 1000000
+```
+
+**Output 3:**
+
+```
+1000000
+```
+
+---
+
+> 🔗 [View on Codeforces](https://codeforces.com/contest/1144/problem/B)
+
+---
+*Synced by [CodeSync Pro](https://github.com/Pri8899/CodeSync-Pro-Extension)*
