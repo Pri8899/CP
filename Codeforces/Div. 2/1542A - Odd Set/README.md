@@ -49,6 +49,7 @@ For each test case, print "`Yes`" if it can be split into exactly `n` pairs so t
 2 3
 4
 1 5 3 2 6 7 3 4
+
 ```
 
 **Output:**
@@ -59,6 +60,7 @@ No
 No
 Yes
 No
+
 ```
 
 ## Note
@@ -71,7 +73,7 @@ In the fourth test case, a possible way of splitting the set is `(2,3)`.
 
 ---
 
-> 🔗 [View on Codeforces](https://codeforces.com/problemset/problem/1542/A)
+> 🔗 [View on Codeforces](https://codeforces.com/contest/1542/problem/A)
 
 ---
 *Synced by [CodeSync Pro](https://github.com/Pri8899/CodeSync-Pro-Extension)*
