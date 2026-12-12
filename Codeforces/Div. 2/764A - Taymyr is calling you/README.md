@@ -37,36 +37,42 @@ Print single integer — the minimum number of artists that should be killed so
 
 ```
 1 1 10
+
 ```
 
 **Output 1:**
 
 ```
 10
+
 ```
 
 **Example 2:**
 
 ```
 1 2 5
+
 ```
 
 **Output 2:**
 
 ```
 2
+
 ```
 
 **Example 3:**
 
 ```
 2 3 9
+
 ```
 
 **Output 3:**
 
 ```
 1
+
 ```
 
 ## Note
@@ -81,7 +87,7 @@ In the third test — only the artist which comes on the sixth minute.
 
 ---
 
-> 🔗 [View on Codeforces](https://codeforces.com/problemset/problem/764/A)
+> 🔗 [View on Codeforces](https://codeforces.com/contest/764/problem/A)
 
 ---
 *Synced by [CodeSync Pro](https://github.com/Pri8899/CodeSync-Pro-Extension)*
