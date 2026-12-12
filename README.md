@@ -29,12 +29,12 @@
 
 | # | Platform | Problem | Category / Division | Language | Date Solved | Solution |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **Codeforces** | [2185B - Prefix Max](https://codeforces.com/problemset/problem/2185/B) | Div. 4 | C++ | 2026-12-10 | [Solution](Codeforces/Div.%204/2185B%20-%20Prefix%20Max) |
-| 2 | **Codeforces** | [2185A - Perfect Root](https://codeforces.com/problemset/problem/2185/A) | Div. 4 | C++ | 2026-12-10 | [Solution](Codeforces/Div.%204/2185A%20-%20Perfect%20Root) |
-| 3 | **Codeforces** | [1144B - Parity Alternated Deletions](https://codeforces.com/problemset/problem/1144/B) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144B%20-%20Parity%20Alternated%20Deletions/1144B%20-%20Parity%20Alternated%20Deletions.cpp) |
-| 4 | **Codeforces** | [1144C - Two Shuffled Sequences](https://codeforces.com/problemset/problem/1144/C) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144C%20-%20Two%20Shuffled%20Sequences/1144C%20-%20Two%20Shuffled%20Sequences.cpp) |
-| 5 | **Codeforces** | [1144A - Diverse Strings](https://codeforces.com/problemset/problem/1144/A) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144A%20-%20Diverse%20Strings/1144A%20-%20Diverse%20Strings.cpp) |
-| 6 | **Codeforces** | [2193A - DBMB and the Array](https://codeforces.com/problemset/problem/2193/A) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/2193A%20-%20DBMB%20and%20the%20Array/2193A%20-%20DBMB%20and%20the%20Array.cpp) |
+| 1 | **Codeforces** | [2193A - DBMB and the Array](https://codeforces.com/problemset/problem/2193/A) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/2193A%20-%20DBMB%20and%20the%20Array) |
+| 2 | **Codeforces** | [2185B - Prefix Max](https://codeforces.com/problemset/problem/2185/B) | Div. 4 | C++ | 2026-12-10 | [Solution](Codeforces/Div.%204/2185B%20-%20Prefix%20Max) |
+| 3 | **Codeforces** | [2185A - Perfect Root](https://codeforces.com/problemset/problem/2185/A) | Div. 4 | C++ | 2026-12-10 | [Solution](Codeforces/Div.%204/2185A%20-%20Perfect%20Root) |
+| 4 | **Codeforces** | [1144B - Parity Alternated Deletions](https://codeforces.com/problemset/problem/1144/B) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144B%20-%20Parity%20Alternated%20Deletions/1144B%20-%20Parity%20Alternated%20Deletions.cpp) |
+| 5 | **Codeforces** | [1144C - Two Shuffled Sequences](https://codeforces.com/problemset/problem/1144/C) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144C%20-%20Two%20Shuffled%20Sequences/1144C%20-%20Two%20Shuffled%20Sequences.cpp) |
+| 6 | **Codeforces** | [1144A - Diverse Strings](https://codeforces.com/problemset/problem/1144/A) | Div. 3 | C++ | 2026-12-11 | [Solution](Codeforces/Div.%203/1144A%20-%20Diverse%20Strings/1144A%20-%20Diverse%20Strings.cpp) |
 | 7 | **Codeforces** | [43A - Football](https://codeforces.com/problemset/problem/43/A) | Div. 2 | C++ | 2026-12-09 | [Solution](Codeforces/Div.%202/43A%20-%20Football/43A%20-%20Football.cpp) |
 | 8 | **Codeforces** | [1542A - Odd Set](https://codeforces.com/problemset/problem/1542/A) | Div. 2 | C++ | 2026-12-09 | [Solution](Codeforces/Div.%202/1542A%20-%20Odd%20Set/1542A%20-%20Odd%20Set.cpp) |
 | 9 | **Codeforces** | [2104A - Three Decks](https://codeforces.com/problemset/problem/2104/A) | Div. 2 | C++ | 2026-12-08 | [Solution](Codeforces/Div.%202/2104A%20-%20Three%20Decks/2104A%20-%20Three%20Decks.cpp) |
