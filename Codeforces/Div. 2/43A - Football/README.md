@@ -36,12 +36,14 @@ Print the name of the winning team. We remind you that in football the team that
 ```
 1
 ABC
+
 ```
 
 **Output 1:**
 
 ```
 ABC
+
 ```
 
 **Example 2:**
@@ -53,17 +55,19 @@ ABA
 ABA
 A
 A
+
 ```
 
 **Output 2:**
 
 ```
 A
+
 ```
 
 ---
 
-> 🔗 [View on Codeforces](https://codeforces.com/problemset/problem/43/A)
+> 🔗 [View on Codeforces](https://codeforces.com/contest/43/problem/A)
 
 ---
 *Synced by [CodeSync Pro](https://github.com/Pri8899/CodeSync-Pro-Extension)*
