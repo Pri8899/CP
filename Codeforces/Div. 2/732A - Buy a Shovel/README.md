@@ -41,36 +41,42 @@ Print the required minimum number of shovels Polycarp has to buy so that he can 
 
 ```
 117 3
+
 ```
 
 **Output 1:**
 
 ```
 9
+
 ```
 
 **Example 2:**
 
 ```
 237 7
+
 ```
 
 **Output 2:**
 
 ```
 1
+
 ```
 
 **Example 3:**
 
 ```
 15 2
+
 ```
 
 **Output 3:**
 
 ```
 2
+
 ```
 
 ## Note
@@ -83,7 +89,7 @@ In the third example Polycarp should buy two shovels and pay `2·15 = 30` burles
 
 ---
 
-> 🔗 [View on Codeforces](https://codeforces.com/problemset/problem/732/A)
+> 🔗 [View on Codeforces](https://codeforces.com/contest/732/problem/A)
 
 ---
 *Synced by [CodeSync Pro](https://github.com/Pri8899/CodeSync-Pro-Extension)*
