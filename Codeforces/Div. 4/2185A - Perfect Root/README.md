@@ -42,6 +42,7 @@ For each test case, output `n` distinct perfect roots. Each perfect root `x` mus
 1
 2
 5
+
 ```
 
 **Output:**
