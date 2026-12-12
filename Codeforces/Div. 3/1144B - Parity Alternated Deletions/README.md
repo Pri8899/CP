@@ -51,12 +51,14 @@ Print one integer — the **minimum** possible sum of **non-deleted** elements o
 ```
 5
 1 5 7 8 2
+
 ```
 
 **Output 1:**
 
 ```
 0
+
 ```
 
 **Example 2:**
@@ -64,12 +66,14 @@ Print one integer — the **minimum** possible sum of **non-deleted** elements o
 ```
 6
 5 1 2 4 6 3
+
 ```
 
 **Output 2:**
 
 ```
 0
+
 ```
 
 **Example 3:**
@@ -77,12 +81,14 @@ Print one integer — the **minimum** possible sum of **non-deleted** elements o
 ```
 2
 1000000 1000000
+
 ```
 
 **Output 3:**
 
 ```
 1000000
+
 ```
 
 ---
