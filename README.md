@@ -219,6 +219,7 @@
 | 188 | **Codeforces** | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | Div. 2 | C++ | 2026-09-30 | [Solution](Codeforces/Div.%202/71A%20-%20Way%20Too%20Long%20Words/71A%20-%20Way%20Too%20Long%20Words.cpp) |
 | 189 | **Codeforces** | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | Div. 2 | C++ | 2026-09-30 | [Solution](Codeforces/Div.%202/4A%20-%20Watermelon/4A%20-%20Watermelon.cpp) |
 | 190 | **Codeforces** | [118A - String Task](https://codeforces.com/problemset/problem/118/A) | Div. 2 | C++ | 2026-09-30 | [Solution](Codeforces/Div.%202/118A%20-%20String%20Task/118A%20-%20String%20Task.cpp) |
+| 191 | **Codeforces** | [1760B - Atilla's Favorite Problem](https://codeforces.com/problemset/problem/1760/B) | Div. 4 | C++ | 2026-12-13 | [Solution](Codeforces/Div.%204/1760B%20-%20Atilla's%20Favorite%20Problem) |
 
 <br/>
 
