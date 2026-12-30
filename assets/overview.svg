@@ -14,7 +14,7 @@
       <rect width="1000" height="483" rx="16" />
     </clipPath>
     <clipPath id="cs-ov-plat-clip-cf"><rect x="150" y="0" width="730" height="10" rx="5"><animate attributeName="width" from="0" to="730" dur="1.05s" begin="0.00s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect></clipPath>
-    <clipPath id="cs-ov-plat-clip-lc"><rect x="150" y="0" width="63" height="10" rx="5"><animate attributeName="width" from="0" to="63" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect></clipPath>
+    <clipPath id="cs-ov-plat-clip-lc"><rect x="150" y="0" width="62" height="10" rx="5"><animate attributeName="width" from="0" to="62" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect></clipPath>
     <clipPath id="cs-ov-cf-clip"><rect x="0" y="0" width="920" height="10" rx="5" /></clipPath>
     <clipPath id="cs-ov-lc-clip"><rect x="0" y="0" width="920" height="10" rx="5" /></clipPath>
     <clipPath id="cs-ov-cf-rev"><rect x="0" y="0" width="920" height="10" rx="5"><animate attributeName="width" from="0" to="920" dur="1.15s" begin="0.24s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect></clipPath>
@@ -57,7 +57,7 @@
         <rect width="112" height="24" rx="12" fill="#18191c" stroke="#2c2f36" stroke-width="1" />
         <circle cx="14" cy="12" r="3.2" fill="#10b981"><animate attributeName="r" values="2.8; 4.2; 2.8" dur="2.2s" repeatCount="indefinite" /></circle>
        <circle cx="14" cy="12" r="3.2" fill="none" stroke="#10b981" stroke-width="1.2"><animate attributeName="r" values="3.2; 9" dur="2.2s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.8; 0" dur="2.2s" repeatCount="indefinite" /></circle>
-        <text x="64" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f4f6">202 total</text>
+        <text x="64" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f4f6">203 total</text>
       </g>
     </g>
   </g>
@@ -81,7 +81,7 @@
           <animate attributeName="r" values="3.0; 4.5; 3.0" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>
           <animate attributeName="fill-opacity" values="0.85; 0.35; 0.85" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>
         </circle>
-        <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">186</text>
+        <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">187</text>
       </g>
     </g>
     <!-- LeetCode -->
@@ -89,15 +89,15 @@
       <g class="cs-ov-rise" style="animation-delay:0.08s">
         <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f3f4f6">LeetCode</text>
         <rect x="150" y="0" width="730" height="10" rx="5" fill="#252629" />
-        <rect x="150" y="0" width="63" height="10" rx="5" fill="#f59e0b">
-        <animate attributeName="width" from="0" to="63" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        <rect x="150" y="0" width="62" height="10" rx="5" fill="#f59e0b">
+        <animate attributeName="width" from="0" to="62" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
         <g clip-path="url(#cs-ov-plat-clip-lc)">
           <rect y="0" width="90" height="10" fill="#ffffff" fill-opacity="0.35">
-            <animate attributeName="x" values="60; 303; 303" dur="4.2s" begin="1.15s" keyTimes="0; 0.55; 1" repeatCount="indefinite"/>
+            <animate attributeName="x" values="60; 302; 302" dur="4.2s" begin="1.15s" keyTimes="0; 0.55; 1" repeatCount="indefinite"/>
           </rect>
         </g>
         <circle cy="5" r="4" fill="#ffffff" fill-opacity="0.85">
-          <animate attributeName="cx" from="150" to="210" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/>
+          <animate attributeName="cx" from="150" to="209" dur="1.05s" begin="0.08s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/>
           <animate attributeName="r" values="3.0; 4.5; 3.0" dur="2.4s" begin="1.30s" repeatCount="indefinite"/>
           <animate attributeName="fill-opacity" values="0.85; 0.35; 0.85" dur="2.4s" begin="1.30s" repeatCount="indefinite"/>
         </circle>
@@ -140,7 +140,7 @@
         <rect width="920" height="10" rx="5" fill="#252629" />
         <g clip-path="url(#cs-ov-cf-clip)">
           <g clip-path="url(#cs-ov-cf-rev)">
-            <rect x="0" y="0" width="10" height="10" fill="#ef4444" /><rect x="10" y="0" width="425" height="10" fill="#3b82f6" /><rect x="435" y="0" width="168" height="10" fill="#10b981" /><rect x="603" y="0" width="242" height="10" fill="#f59e0b" /><rect x="845" y="0" width="75" height="10" fill="#8b5cf6" />
+            <rect x="0" y="0" width="10" height="10" fill="#ef4444" /><rect x="10" y="0" width="423" height="10" fill="#3b82f6" /><rect x="433" y="0" width="172" height="10" fill="#10b981" /><rect x="605" y="0" width="241" height="10" fill="#f59e0b" /><rect x="846" y="0" width="74" height="10" fill="#8b5cf6" />
           </g>
           
         <rect y="0" width="130" height="10" fill="#ffffff" fill-opacity="0.38">
@@ -163,7 +163,7 @@
       <g transform="translate(368, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#10b981">
         <animate attributeName="r" values="4.0; 5.0; 4.0" dur="2.70s" begin="0.30s" repeatCount="indefinite"/></circle>
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 3: <tspan font-weight="700" fill="#f3f4f6">34</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 3: <tspan font-weight="700" fill="#f3f4f6">35</tspan></text>
       </g>
       <g transform="translate(552, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#f59e0b">
