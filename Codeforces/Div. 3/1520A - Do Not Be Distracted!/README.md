@@ -64,6 +64,7 @@ FFGZZZY
 Z
 2
 AB
+
 ```
 
 **Output:**
@@ -74,6 +75,7 @@ NO
 YES
 YES
 YES
+
 ```
 
 ---
